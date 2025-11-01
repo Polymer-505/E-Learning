@@ -1,0 +1,31 @@
+.launguage-level {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+
+.launguage-level__item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 5px solid transparent;
+}
+
+.launguage-level__link {
+  color: var(--dark-gray);
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.launguage-level__name {
+  padding: 4px 8px;
+  font-size: 17px;
+  border-radius: 4px;
+}
+
+.launguage-level__name--easy {
+  background-color: rgba(99, 155, 109, 0.3);
+  color: #639b6d;
+}
